@@ -1,78 +1,116 @@
 <!DOCTYPE html>
-<html>
-  <head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edgar Schönfeld</title>
+<link rel="shortcut icon" href="images/science.png">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+    background: #ffffff;
+    color: #000000;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  a { color: inherit; }
+  .sidebar {
+    position: fixed; left: 0; top: 0; bottom: 0;
+    width: 24%; min-width: 300px; max-width: 462px;
+    background: #eef1f1;
+    padding: 48px 40px;
+    display: flex; flex-direction: column;
+    overflow-y: auto;
+  }
+  .sidebar .spacer { flex: 1; min-height: 24px; }
+  .profile-pic {
+    width: 152px; height: 152px; border-radius: 50%;
+    object-fit: cover; display: block;
+  }
+  .name { font-size: 32px; font-weight: 700; margin: 36px 0 0; line-height: 1.2; }
+  .position { margin: 28px 0 0; }
+  .position a { text-decoration: underline; text-underline-offset: 3px; }
+  .location { margin: 18px 0 0; display: flex; align-items: center; gap: 10px; }
+  .location svg, .email-row svg, .links svg { width: 19px; height: 19px; flex: none; }
+  .email-row { margin: 34px 0 0; }
+  .email-row a { text-decoration: none; display: flex; align-items: center; gap: 10px; }
+  .email-row a:hover, .links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .links { list-style: none; margin: 34px 0 0; padding: 0; }
+  .links li { margin: 0 0 22px; }
+  .links a { text-decoration: none; display: flex; align-items: center; gap: 10px; }
+  main {
+    margin-left: max(300px, min(24%, 462px));
+    padding: 48px 64px 80px;
+  }
+  .column { max-width: 875px; margin: 0 auto; }
+  h1 { font-size: 32px; margin: 0 0 22px; }
+  h2 { font-size: 26px; margin: 56px 0 18px; }
+  p { margin: 0 0 18px; }
+  main p a { text-decoration: underline; text-underline-offset: 3px; }
+  .experience { border-top: 1px solid rgba(0,0,0,.28); }
+  .experience .row {
+    display: grid; grid-template-columns: 130px 1fr auto; gap: 24px;
+    align-items: baseline; padding: 14px 0;
+    border-bottom: 1px solid rgba(0,0,0,.28);
+    font-size: 16px;
+  }
+  .experience .years { color: rgba(0,0,0,.62); white-space: nowrap; }
+  .experience .org { font-weight: 700; }
+  .experience .role { color: rgba(0,0,0,.62); text-align: right; }
+  @media (max-width: 820px) {
+    .sidebar { position: static; width: auto; max-width: none; min-width: 0; }
+    main { margin-left: 0; padding: 40px 28px 64px; }
+    .experience .row { grid-template-columns: 104px 1fr; }
+    .experience .role { grid-column: 2; text-align: left; }
+  }
+</style>
+</head>
+<body>
+  <aside class="sidebar">
+    <img class="profile-pic" src="images/prof_pic_square.jpg" alt="Edgar Schönfeld">
+    <div class="name">Edgar Schönfeld</div>
+    <p class="position">Research Scientist at <a href="https://ai.meta.com">Meta Superintelligence Labs</a></p>
+    <p class="location">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      Zürich, Switzerland
+    </p>
+    <ul class="links">
+      <li><a href="mailto:edgarschoenfeld@live.de">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Email</a></li>
+      <li><a href="https://scholar.google.com/citations?user=tvgSaXsAAAAJ&amp;hl=en&amp;oi=ao">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4 1 9l11 5 9-4.1V15h2V9L12 4zM5 11.6V16c0 1.7 3.1 3 7 3s7-1.3 7-3v-4.4l-7 3.2-7-3.2z"/></svg>
+        Scholar</a></li>
+      <li><a href="https://github.com/edgarschnfld">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        GitHub</a></li>
+      <li><a href="https://twitter.com/schoenfeldedgar">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 4.9c-.8.4-1.7.6-2.6.8a4.5 4.5 0 0 0 2-2.5c-.9.5-1.9.9-2.9 1.1A4.5 4.5 0 0 0 11.7 8.6 12.8 12.8 0 0 1 2.4 3.8a4.5 4.5 0 0 0 1.4 6A4.4 4.4 0 0 1 1.8 9.3v.1a4.5 4.5 0 0 0 3.6 4.4c-.6.2-1.3.2-1.9.1a4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 1 18.9a12.7 12.7 0 0 0 6.9 2c8.3 0 12.8-6.9 12.8-12.8v-.6c.9-.6 1.6-1.4 2.3-2.3z"/></svg>
+        Twitter</a></li>
+      <li><a href="https://www.linkedin.com/in/edgar-schoenfeld-4b259412b/">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.7 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+        LinkedIn</a></li>
+    </ul>
+    <div class="spacer"></div>
+  </aside>
 
-    <meta charset="utf-8">
-    <title>Edgar Schönfeld</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/science.png">
-    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,400" rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="application.css">
+  <main>
+    <div class="column">
+      <h1>About</h1>
+      <p>I am a Research Scientist at <a href="https://ai.meta.com">Meta Superintelligence Labs</a> in Zürich, working on image and video models for Meta's family of apps. Before joining Meta, I earned my PhD at the <a href="https://www.bosch-ai.com">Bosch Center for AI</a> in partnership with the <a href="https://www.mpi-inf.mpg.de/home">Max Planck Institute for Informatics</a>, where I focused on generative adversarial networks under the supervision of <a href="https://scholar.google.com/citations?user=ILgZT7MAAAAJ&amp;hl=en&amp;oi=ao">Anna Khoreva</a> and <a href="https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/people/bernt-schiele">Bernt Schiele</a>.</p>
+      <p>Projects I have worked on at Meta include <a href="https://dev.meta.ai/models/muse-image">Muse Image 2</a>, where I worked on data ablations for post-training. <a href="https://ai.meta.com/research/movie-gen/">MovieGen Efficiency</a>, where I provided core contributions to bring generation latency from minutes to seconds. <a href="https://ai.meta.com/research/publications/imagine-flash-accelerating-emu-diffusion-models-with-backward-distillation/">Imagine Flash</a>, the real-time image generation system in Meta's apps, where I trained the models for the production releases.</p>
 
-    <!-- https://til.simonwillison.net/mastodon/verifying-github-on-mastodon
-    <link rel="me" href="https://ruby.social/@henrik">
-    -->
-  </head>
-  <body>
-    <div class="outer-container">
-      <div class="inner-container">
-        <p class="page-title"> Edgar Schönfeld </p>
-        <img src="images/prof_pic_square.jpg" alt="" class="the-pug">
-
-        <p> I am a Research Scientist at 
-          <a href="https://ai.meta.com" style="text-decoration: none; font: inherit;  cursor: pointer; color: darkblue">Meta Superintelligence Labs</a>
-          in Zürich, working on image and video models for Meta's family of apps. Before joining Meta, I earned my PhD at the 
-          <a href="https://www.bosch-ai.com" style="text-decoration: none; font: inherit;  cursor: pointer; color: darkblue">Bosch Center for AI</a> 
-          in partnership with the 
-          <a href="https://www.mpi-inf.mpg.de/home" style="text-decoration: none; font: inherit;  cursor: pointer; color: darkblue">Max Planck Institute for Informatics</a>, 
-          where I focused on generative adversarial networks under the supervision of 
-          <a href="https://scholar.google.com/citations?user=ILgZT7MAAAAJ&hl=en&oi=ao" style="text-decoration: none; font: inherit;  cursor: pointer; color: darkblue">Anna Khoreva</a> 
-          and 
-          <a href="https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/people/bernt-schiele" style="text-decoration: none; font: inherit;  cursor: pointer; color: darkblue">Bernt Schiele</a>.</a>
-        </p>
-
-        
-        <p>Projects I have worked on at Meta include <a href="https://dev.meta.ai/models/muse-image" style="text-decoration: none; font: inherit; cursor: pointer; color: darkblue">Muse Image 2</a>, where I worked on data ablations for post-training. <a href="https://ai.meta.com/research/movie-gen/" style="text-decoration: none; font: inherit; cursor: pointer; color: darkblue">MovieGen Efficiency</a>, where I provided core contributions to bring generation latency from minutes to seconds. <a href="https://ai.meta.com/research/publications/imagine-flash-accelerating-emu-diffusion-models-with-backward-distillation/" style="text-decoration: none; font: inherit; cursor: pointer; color: darkblue">Imagine Flash</a>, the real-time image generation system in Meta's apps, where I trained the models for the production releases.</p>
-      <!--<div class="heading"> Links </div> -->
-        <p>
-          <a class="social-link" href="https://scholar.google.com/citations?user=tvgSaXsAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">Scholar</a>
-
-          <a class="social-link"  href="https://github.com/edgarschnfld" target="_blank" rel="noopener noreferrer">GitHub</a>
-
-
-          <a class="social-link"  href="https://www.linkedin.com/in/edgar-schoenfeld-4b259412b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-
-          <a class="social-link"  href="https://twitter.com/schoenfeldedgar" target="_blank" rel="noopener noreferrer">X</a>
-
-          <a class="social-link"  href="mailto:edgarschoenfeld@live.de">Email</a>
-
-        </p>
-        <!--
-          {{public/pdf/CV_Edgar_Schoenfeld.pdf | prepend: site.baseurl | prepend: site.url  }}
-
-          href="{{ '/pdf/CV_Edgar_Schoenfeld.pdf' | prepend: site.baseurl | prepend: site.url  }}"
-
-          works:
-          href="pdf/CV_Edgar_Schoenfeld.pdf"
-
-          href="{{ 'pdf/CV_Edgar_Schoenfeld.pdf' | prepend: site.baseurl | prepend: site.url  }}"
-        -->
-
-        <!--
-
-        <ul class="links big-top-space">
-          <li class="links__link"><a href="/uses">Uses</a></li>
-          <li class="links__link"><a href="https://nyh.name">Projects</a></li>
-        </ul>
-
-        <ul class="links small-top-space">
-          <li class="links__link"><a href="https://github.com/henrik">GitHub</a></li>
-          <li class="links__link"><a href="https://ruby.social/@henrik">Mastodon</a></li>
-          <li class="links__link"><a href="https://instagram.com/henrikn">Instagram</a></li>
-          <li class="links__link"><a href="https://pinboard.in/u:henrik">Pinboard</a></li>
-        </ul>
-        -->
+      <h2>Experience</h2>
+      <div class="experience">
+        <div class="row"><span class="years">2025–</span><span class="org">Meta Superintelligence Labs</span><span class="role">Research Scientist</span></div>
+        <div class="row"><span class="years">2022–2025</span><span class="org">Meta GenAI</span><span class="role">Research Scientist</span></div>
+        <div class="row"><span class="years">2019–2022</span><span class="org">Max Planck Institute for Informatics &amp; Bosch Center for AI</span><span class="role">PhD, Computer Science</span></div>
+        <div class="row"><span class="years">2016–2018</span><span class="org">University of Amsterdam</span><span class="role">M.Sc., Artificial Intelligence</span></div>
+        <div class="row"><span class="years">2013–2016</span><span class="org">TU Delft &amp; Erasmus University Rotterdam</span><span class="role">B.Sc., Nanobiology</span></div>
       </div>
     </div>
-  </body>
+  </main>
+</body>
 </html>
