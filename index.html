@@ -10,8 +10,8 @@
   html, body { margin: 0; padding: 0; }
   body {
     font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
-    background: #2e383f;
-    color: #f4f6f7;
+    background: #ffffff;
+    color: #000000;
     font-size: 17px;
     line-height: 1.55;
   }
@@ -19,7 +19,7 @@
   .sidebar {
     position: fixed; left: 0; top: 0; bottom: 0;
     width: 24%; min-width: 300px; max-width: 462px;
-    background: #1e2429;
+    background: #eef1f1;
     padding: 48px 40px;
     display: flex; flex-direction: column;
     overflow-y: auto;
@@ -49,16 +49,16 @@
   h2 { font-size: 26px; margin: 56px 0 18px; }
   p { margin: 0 0 18px; }
   main p a { text-decoration: underline; text-underline-offset: 3px; }
-  .experience { border-top: 1px solid rgba(244,246,247,.28); }
+  .experience { border-top: 1px solid rgba(0,0,0,.28); }
   .experience .row {
     display: grid; grid-template-columns: 130px 1fr auto; gap: 24px;
     align-items: baseline; padding: 14px 0;
-    border-bottom: 1px solid rgba(244,246,247,.28);
+    border-bottom: 1px solid rgba(0,0,0,.28);
     font-size: 16px;
   }
-  .experience .years { color: #9aa5ad; white-space: nowrap; }
+  .experience .years { color: rgba(0,0,0,.62); white-space: nowrap; }
   .experience .org { font-weight: 700; }
-  .experience .role { color: #9aa5ad; text-align: right; }
+  .experience .role { color: rgba(0,0,0,.62); text-align: right; }
   @media (max-width: 820px) {
     .sidebar { position: static; width: auto; max-width: none; min-width: 0; }
     main { margin-left: 0; padding: 40px 28px 64px; }
