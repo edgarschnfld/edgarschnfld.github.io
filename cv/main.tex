@@ -1,0 +1,285 @@
+    %-------------------------
+% Resume in Latex
+% Author : Sidratul Muntaha Ahmed
+% License : MIT
+%------------------------
+
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\newcommand{\suline}[1]{ \ul{\vphantom{\mathstrut}#1}}
+\newcommand{\duline}[1]{ \ul{ \ul{\vphantom{\mathstrut}#1}}}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand{\phantomletter}{\vphantom{(}}
+%------------------------------------------
+\usepackage{xcolor}
+\definecolor{url_gray}{rgb}{0.4, 0.4, 0.4} 
+\hypersetup{
+    %colorlinks=true,
+    %linkcolor=url_gray,
+    %filecolor=url_gray,      
+    %urlcolor=url_gray,
+    pdftitle={CV Edgar Schoenfeld},
+    %pdfpagemode=FullScreen,
+}
+\usepackage{soul}
+\setulcolor{url_gray}
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%% 
+
+
+\begin{document}
+
+%----------HEADING----------
+
+
+\begin{center}
+    \textbf{\Huge \scshape Edgar Schönfeld} \\ \vspace{1pt}
+    \small
+    \href{https://scholar.google.com/citations?user=tvgSaXsAAAAJ&hl=en}{\ul{Google Scholar\phantomletter}} $|$  
+    \href{https://github.com/edgarschnfld}{\ul{GitHub\phantomletter}} $|$ 
+    \href{https://www.linkedin.com/in/edgar-schoenfeld-4b259412b/}{\ul{LinkedIn\phantomletter}} $|$
+    \href{mailto:edgarschoenfeld@live.de}{\ul{edgarschoenfeld@live.de\phantomletter}} $|$ 
+    \href{tel:+31626497506}{\ul{(+31) 626 49 75 06} } $|$ Neckarhalde 38, 72070 Tübingen
+\end{center}
+
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Meta Superintelligence Labs}{Zürich, Switzerland}
+      {Research Scientist} {June 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Working on image and video models for Meta's family of apps}
+        \resumeItem{Muse Image 2: data ablations for post-training, including supervised fine-tuning and reward models for reinforcement learning}
+      \resumeItemListEnd
+    \medskip
+
+    \resumeSubheading
+      {Meta GenAI}{Zürich, Switzerland}
+      {Research Scientist} {April 2023 -- June 2025}
+      \resumeItemListStart
+        \resumeItem{MovieGen Efficiency: core contributions to bring generation latency from minutes to seconds}
+        \resumeItem{Imagine Flash, the real-time image generation system in Meta's apps: trained the models for the production releases}
+      \resumeItemListEnd
+    \medskip
+
+    \resumeSubheading
+      {Meta Reality Labs}{Zürich, Switzerland}
+      {Research Scientist} {December 2022 -- April 2023}
+    \medskip
+    
+    %\resumeSubheading
+    %  {Bosch Center for AI}{Tübingen, Germany}
+    %  {Research Scientist} {September 2022 – October 2022}
+    %  \resumeItemListStart
+    %    \resumeItem{Working on applied project for synthetic data augmentation}
+    %  \resumeItemListEnd
+    %\medskip
+    
+    \resumeSubheading
+      {Bosch Center for AI}{Stuttgart Area, Germany}
+      {Graduate Student Researcher}{April 2019 – August 2022}
+      \resumeItemListStart
+        \resumeItem{Developing new algorithms for image generation with generative adversarial networks}
+        \resumeItem{Working collaboratively with software engineers on research projects}
+      \resumeItemListEnd
+    \medskip
+    
+    \resumeSubheading
+      {Amsterdam Machine Learning Lab}{Amsterdam, Netherlands}
+      {Research Intern, DARPA-funded}{August – December 2018}
+      \resumeItemListStart
+        \resumeItem{Publication of an algorithm for zero-shot classification}
+        \resumeItem{Mentor: Prof. Zeynep Akata}
+      \resumeItemListEnd
+      
+     
+    \resumeSubHeadingListEnd
+
+
+ 
+ 
+
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Saarland University}{Saarbrücken, Germany}
+      {PhD Candidate in Computer Science}{Expected January 2023}
+          \resumeItemListStart
+            \resumeItem{Co-advised by Prof. Bernt Schiele and Dr. Anna Khoreva}
+            \resumeItem{Research focus: image generation and semantic image synthesis with GANs, GAN steerability}
+        \resumeItemListEnd
+    \medskip
+    \resumeSubheading
+      {University of Amsterdam}{Amsterdam, Netherlands}
+      {Master of Science in Artificial Intelligence}{2016-2019}
+          \resumeItemListStart
+          \resumeItem{Focus on machine learning, computer vision and natural language processing}
+          \resumeItem{MSc thesis final grade 9/10} %; Published at CVPR 2019
+            %\resumeItem{Msc Thesis: \textit{"Generalized Zero- and Few-Shot Learning via Aligned Variational Autoencoders"}}
+            %\resumeItem{Supervisor: Prof. Zeynep Akata; Final grade: 9/10} 
+        \resumeItemListEnd
+    \medskip
+    \resumeSubheading
+      {TU Delft \& Erasmus Medical Center Rotterdam}{Delft/Rotterdam, Netherlands}
+      {Bachelor of Science in Nanobiology}{2013-2016}
+       
+          \resumeItemListStart
+            \resumeItem{Honors program \& cum laude (highest distinction in the Dutch system, top 5\%)}
+          \resumeItem{BSc thesis final grade 9/10; co-authorship in a medical \href{https://onlinelibrary.wiley.com/doi/pdf/10.1002/pros.23745}{\ul{publication}}}
+            %\resumeItem{Bsc Thesis: 
+            %\textit{"Advancement in Culture and Quantification of a Drug Response Assay for Breast Cancer"}}
+         %\resumeItem{Supervisor: Prof. Roland Kanaar \& Dr. Dik van Gent; Final grade: 9/10}
+         
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+%\section{\textbf{Selected Publications}}
+\section{\textbf{Publications}}
+\begin{itemize}[leftmargin=0.15in]%, label={}
+
+\item Sushko, V.$^*$, Schönfeld, E.$^*$, Zhang, D., Gall, J., Schiele, B., \& Khoreva, A., OASIS: Only Adversarial Supervision for Semantic Image Synthesis, \href{https://link.springer.com/article/10.1007/s11263-022-01673-x}{ \ul{\textit{IJCV 2022}}}
+
+\item Schönfeld, E.$^*$, Sushko, V.$^*$, Zhang, D., Gall, J., Schiele, B., \& Khoreva, A., You Only Need Adversarial Supervision for Semantic Image Synthesis, \href{https://openreview.net/forum?id=yvQKLaqNE6M}{ \ul{\textit{ICLR 2021}}}
+
+\item Schönfeld, E., Schiele, B., \& Khoreva, A., A U-Net Based Discriminator for Generative Adversarial Networks, \href{https://openaccess.thecvf.com/content_CVPR_2020/html/Schonfeld_A_U-Net_Based_Discriminator_for_Generative_Adversarial_Networks_CVPR_2020_paper.html}{ \ul{\textit{CVPR 2020}}}
+
+\item Schönfeld, E., Ebrahimi, S., Sinha, S., Darrell, T., \& Akata, Z., Generalized Zero-and Few-Shot Learning via Aligned Variational Autoencoders, \href{https://openaccess.thecvf.com/content_CVPR_2019/html/Schonfeld_Generalized_Zero-_and_Few-Shot_Learning_via_Aligned_Variational_Autoencoders_CVPR_2019_paper.html}{ \ul{\textit{CVPR 2019}}}
+
+\item Schönfeld, E., Ebrahimi, S., Sinha, S., Darrell, T., \& Akata, Z., Cross-Linked Variational Autoencoders for Generalized Zero-Shot Learning, \href{https://openreview.net/pdf?id=BkghJoRNO4}{ \ul{\textit{ICLR Workshop LLD 2019}}}
+
+\item Schönfeld, E., Ebrahimi, S., Sinha, S., Darrell, T., \& Akata, Z.,
+Generalized Zero-Shot Learning via Aligned Variational Autoencoders, \href{https://openaccess.thecvf.com/content_CVPRW_2019/papers/Uncertainty%20and%20Robustness%20in%20Deep%20Visual%20Learning/Schonfeld_Generalized_Zero-Shot_Learning_via_Aligned_Variational_Autoencoders_CVPRW_2019_paper.pdf}{ \ul{\textit{CVPR Workshop FGVC6 2019}}} 
+
+\item Sushko, V.$^*$, Schönfeld, E.$^*$, Zhang, D., Gall, J., Schiele, B., \& Khoreva, A., 3D Noise and Adversarial Supervision Is All You Need for Multi-Modal Semantic Image Synthesis, 
+\href{https://sdg-quality-privacy-bias.github.io/papers/SDG_paper_12.pdf}{ \ul{\textit{ICLR Workshop SDG 2021}}}
+
+\end{itemize}
+
+
+\section{\textbf{Review Activities}} 
+\hspace{0.15in}UAI (Top Reviewer 2021), TPAMI, ICLR, ICML, NeurIPS, GCPR, ECCV, CVPR 
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{\textbf{Programming Skills}}
+\hspace{0.15in}PyTorch, Python, LSF \& SLURM, Linux, Git,
+    \href{https://github.com/edgarschnfld}{ \ul{github.com/edgarschnfld}}
+
+ \section{\textbf{Invited Talks}} 
+\begin{itemize}[leftmargin=0.15in]
+\item The Power of Segmentation-Based GAN Discriminators, UCL Smart Geometry Group, London, October 2021
+\item U-Net Based Discriminators for Image Synthesis, TomTom, Amsterdam, November 2020 
+\end{itemize}
+
+\section{\textbf{Patents}}
+\begin{itemize}[leftmargin=0.15in]%, label={}
+\item Schönfeld, E., Khoreva A., Computer Implemented Method and Device for Classifying Data, US Patent App. 17/143,025
+\item Khoreva A., Zhang D., Schönfeld E., Training Method for a Generator Neural Network Imposing Data Equivariances, US Patent App. 17/149,430
+\item Khoreva A., Schönfeld E., Training a Generator Neural Network Using a Discriminator With Localized Distinguishing Information, US Patent App. 17/138,748
+\end{itemize}
+
+\section{\textbf{Teaching Experience}} 
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Amsterdam}{Amsterdam, Netherlands}
+      {Teaching Assitant: Autonomous Mobile Robots}{January - March 2019}
+\resumeSubHeadingListEnd
+%-------------------------------------------
+\end{document}
+
+
